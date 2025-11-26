@@ -1,0 +1,133 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    width: 100%;
+    font-size: 20px;
+    background-color: rgb(238, 113, 113);
+    color: white;
+
+    /* border-radius: 10px; */
+
+}
+
+.lunch-logo {
+    padding-left: 30px;
+}
+
+.nav {
+    display: flex;
+
+    gap: 40px;
+
+
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    padding-right: 30px;
+}
+
+select {
+    border: none;
+    outline: none;
+    /* appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none; */
+    background: transparent;
+    font-size: 20px;
+    color: white;
+}
+
+.cart {
+    padding: 0%;
+    margin: 0%;
+}
+
+.landing-image {
+    margin-top: 10px;
+    width: 90%;
+    position: relative;
+    left: 50px;
+    border-radius: 10px;
+
+
+}
+
+.veg {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+
+
+}
+
+.veg-img {
+    border-radius: 10px;
+    width: 280px;
+    height: 300px;
+    position: relative;
+    left: 10px;
+}
+
+.veg-card {
+
+    height: 400px;
+    width: 300px;
+    margin-top: 15px;
+
+}
+
+.veg-card-name {
+    position: relative;
+    left: 10px;
+}
+
+.veg-items {
+    margin-top: 30px;
+    font-size: 50px;
+    position: relative;
+    left: 35px;
+}
+
+.veg-filter {
+    display: flex;
+    gap: 10px
+}
+
+.sorting {
+    background-color: black;
+    position: relative;
+    top: 35px;
+    left: 80px;
+    height: 50px;
+    width: 100px;
+}
+
+.veg-input {
+
+    position: relative;
+    top: 35px;
+    left: 80px;
+    height: 50px;
+    width: 500px;
+}
+
+.add-cart {
+    margin-top: 5px;
+    width: 250px;
+    height: 40px;
+    position: relative;
+    left: 20px;
+    background-color: rgb(233, 63, 63);
+    border-radius: 10px;
+}
