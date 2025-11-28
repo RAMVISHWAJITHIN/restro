@@ -1,10 +1,14 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { useSelector } from "react-redux";
 import { HiOutlineShoppingCart } from "react-icons/hi2";
 import lunch from "../assets/lunch.png";
 import { useNavigate } from "react-router-dom";
 const Navbar = () => {
   const navigate = useNavigate();
+  const totalItems = useSelector((state) =>
+    state.cart.cartItems.reduce((acc, item) => acc + item.quantity, 0)
+  );
   return (
     <>
       <div className="container">
@@ -32,8 +36,9 @@ const Navbar = () => {
           </Link>
           <Link to="/cart" className="nav-link">
             <HiOutlineShoppingCart size={24} className="cart" />
-            cart
+            Cart ({totalItems})
           </Link>
+
           <Link to="/login" className="nav-link">
             Login
           </Link>
